@@ -32,7 +32,7 @@ pipeline {
     echo 'Pipeline failed!'
 
     mail(
-        to: 'your-email@gmail.com',
+        to: 'danahsafwat2002@gmail.com',
         subject: "🚨 Build Failed | ${env.JOB_NAME} #${env.BUILD_NUMBER}",
         mimeType: 'text/html',
         body: """
